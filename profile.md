@@ -15,3 +15,5 @@ Vennila
 
 ## 🎉 Fun Fact
 I love improving my coding skills every day!
+## 🚀 Career Goal
+To become a skilled full-stack developer.
